@@ -39,7 +39,7 @@
                 id="obiekt"
                 src="#model-3d"
                 position="0 0 0"
-                rotation="0 180 0"
+                rotation="0 0 0"
                 scale="0.5 0.5 0.5">
             </a-gltf-model>
         </a-marker>
@@ -77,7 +77,7 @@
             const maxS = (1 + sila).toFixed(2);
             animString = `property: scale; from: ${minS} ${minS} ${minS}; to: ${maxS} ${maxS} ${maxS}; dir: alternate; loop: true; dur: ${czas}; easing: easeInOutQuad`;
         } else if (rodzaj === "skakanie") {
-            animString = `property: position; from: 0 0 0; to: 0 ${sila} 0; dir: alternate; loop: true; dur: ${Math.round(czas / 2)}; easing: easeOutQuad`;
+            animString = `property: position; from: 0 0 0; to: 0  0 ${sila}; dir: alternate; loop: true; dur: ${Math.round(czas / 2)}; easing: easeOutQuad`;
         } else if (rodzaj === "brak") {
             animString = "";
         } else {
